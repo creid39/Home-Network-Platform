@@ -1,0 +1,19 @@
+[project]
+name = "Home-Network-Platform"
+description = "Enables visual representation of home network devices and connections"
+version = "2026.07.25"
+authors = [{name = "Christian Reid", email = "reidchristian5@gmail.com"}]
+readme = "README.md"
+
+requires-python = ">=3.10"
+
+dependencies = [
+    "proxmoxer",
+    "requests",
+    "paramiko",
+    "openssh_wrapper",
+    "pyyaml"
+]
+
+[project.scripts]
+hnp-cli = "home_network_platform.main:main"

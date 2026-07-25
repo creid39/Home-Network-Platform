@@ -1,0 +1,4 @@
+proxmox:
+  host: "192.168.1.34"
+  username: "root@pam"
+  password: "muffinman39/C9"
